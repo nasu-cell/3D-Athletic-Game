@@ -2,8 +2,6 @@
 
 さまざまなギミックが配置されたステージを、ストックとチェックポイントを頼りにゴールまで進む Unity 製の 3D アスレチックゲームです。
 
-> ⚠️ 開発中（v0.1.0）です。仕様や内容は今後変更される可能性があります。
-
 <div align="left">
   <img src="Images/タイトル.png" width="700">
 </div>
@@ -219,7 +217,6 @@ transform.rotation = Quaternion.Slerp(transform.rotation, targetRotetion, Time.d
 
 - [ ] ステージの追加
 - [ ] 加速/減速エリア（SpeedUpArea / SpeedDownArea）の配置（実装済み・未配置）
-- [ ] *(記入)*
 
 ---
 
